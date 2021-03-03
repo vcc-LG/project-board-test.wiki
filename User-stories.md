@@ -3,13 +3,15 @@
 ### As a developer
 
 - I can follow a README to install and run the application from scratch locally so that I can easily work on the application
-- I can consult a style guide so that I create UI assets which match the site style
+- I can consult a style guide so that I create UI assets which match the site style 
 - I can deploy the application to any environment from Slack so that I can control the lifecycle of the application
 - I know where and how to report bugs so that problems in the application can be fixed as quickly as practicable
 - I can view a list of prioritised tickets grouped by milestones so that I know what I should work on next
 - I can view detailed application logs from each deployment environment so that I can more easily fix issues 
 - I am notified if the website breaks so that I can quickly fix it
 - I can refer to documentation that describes how to create releases for deployment so that the product can be released quickly and regularly
+- I have my code reviewed and approved by another developer before it can be merged so that code quality in the application is retained
+
 
 ### As a user
 
@@ -31,10 +33,11 @@
 - I can create new sites for users so that they can view information from their resources
 - I can disassociate a site from a user so that I can control which information a user can see
  
+ 
 
 ### As a home user
 
-- I can view a brief summary of my energy usage so that I understand how I use my energy at home at a glance
+- I can view a brief summary of my energy usage and costs so that I understand how I use my energy at home at a glance
 - I can view a list of the assets associated with my home so that I can easily navigate to detailed information for each asset
 
 
