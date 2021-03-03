@@ -4,7 +4,6 @@
 
 - I want to be able to follow a README to install and run the application from scratch locally so that developers can easily work on the application
 - I can consult a style guide so that I create UI assets which match the site style
-- I 
 
 
 ### As a user
@@ -15,6 +14,7 @@
 - I can change the email address associated with my account so that my account details are up to date
 - I can reset my password so that if I forget it I can still log in
 - I can request and receive all data associated with my account to conform to information governance legislation  
+- I am given the option to refuse cookies from the site so that my user rights are respected 
 
 ### As an super-administrative user
 
@@ -37,7 +37,8 @@
 
 ### As an energy manager user 
 
-- I can create a site which is associated with my account.
+- I can see which sites are associated with my account so that I can view the information produced from those sites
+- I can see a brief summary of the data associated with my sites so that I can quickly understand the status of the sites
 - 
 
 
