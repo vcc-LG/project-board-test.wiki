@@ -2,9 +2,11 @@
 
 ### As a developer
 
-- I want to be able to follow a README to install and run the application from scratch locally so that developers can easily work on the application
+- I can follow a README to install and run the application from scratch locally so that I can easily work on the application
 - I can consult a style guide so that I create UI assets which match the site style
-
+- I can deploy the application to any environment from Slack so that I can control the lifecycle of the application
+- I know where and how to report bugs so that problems in the application can be fixed as quickly as practicable
+- I can view a list of prioritised tickets grouped by milestones so that I know what I should work on next
 
 ### As a user
 
