@@ -7,6 +7,9 @@
 - I can deploy the application to any environment from Slack so that I can control the lifecycle of the application
 - I know where and how to report bugs so that problems in the application can be fixed as quickly as practicable
 - I can view a list of prioritised tickets grouped by milestones so that I know what I should work on next
+- I can view detailed application logs from each deployment environment so that I can more easily fix issues 
+- I am notified if the website breaks so that I can quickly fix it
+- I can refer to documentation that describes how to create releases for deployment so that the product can be released quickly and regularly
 
 ### As a user
 
