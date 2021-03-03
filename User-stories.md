@@ -31,7 +31,6 @@
 
 - I can view a brief summary of my energy usage so that I understand how I use my energy at home at a glance
 - I can view a list of the assets associated with my home so that I can easily navigate to detailed information for each asset
-- 
 
 
 ### As an energy manager user 
