@@ -25,6 +25,10 @@ A `Site Report` belongs to a `Site` and contains a number of properties such as 
 
 
 ### Asset
+An `Asset` belongs to a `Site`. It has several properties, including:
+- 'AssetType' (an enum with values such as 'GENERATOR' and 'EV_CHARGER'
+- 'External_id' 
+- 'Properties' (a JSON string containing information such as 'rated_energy')
 
 ### Weather data
 An orphaned model which contains information pertaining to weather over a time window.
