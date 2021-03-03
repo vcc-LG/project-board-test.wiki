@@ -39,6 +39,3 @@
 - I can see which sites are associated with my account so that I can view the information produced from those sites
 - I can see a brief summary of the data associated with my sites so that I can quickly understand the status of the sites
 - I can see a graph showing the change in energy usage over time for a site so that I can understand how that site is consuming electricity
--   
-
-
