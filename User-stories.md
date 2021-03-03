@@ -15,6 +15,7 @@
 - I can reset my password so that if I forget it I can still log in
 - I can request and receive all data associated with my account to conform to information governance legislation  
 - I am given the option to refuse cookies from the site so that my user rights are respected 
+- I can export the data associated with any chart on the site so that I can have full control of my data
 
 ### As an super-administrative user
 
@@ -26,12 +27,10 @@
 - I can disassociate a site from a user so that I can control which information a user can see
  
 
-### As an administrative user
-
-
 ### As a home user
 
-- I can view metrics of my energy usage so that I understand how I use my energy at home
+- I can view a brief summary of my energy usage so that I understand how I use my energy at home at a glance
+- I can view a list of the assets associated with my home so that I can easily navigate to detailed information for each asset
 - 
 
 
@@ -39,6 +38,7 @@
 
 - I can see which sites are associated with my account so that I can view the information produced from those sites
 - I can see a brief summary of the data associated with my sites so that I can quickly understand the status of the sites
-- 
+- I can see a graph showing the change in energy usage over time for a site so that I can understand how that site is consuming electricity
+-   
 
 
