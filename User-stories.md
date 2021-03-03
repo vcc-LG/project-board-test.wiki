@@ -3,6 +3,8 @@
 ### As a developer
 
 - I want to be able to follow a README to install and run the application from scratch locally so that I can easily perform my work
+- I can consult a style guide so that I create UI assets which match the site style
+- 
 
 
 ### As a user
@@ -21,6 +23,7 @@
 - I can delete user accounts so that I can deal with user account deletion requests
 - I can reset the password for user accounts so that I can deal with support requests for password resets
 
+
 ### As an administrative user
 
 
@@ -32,6 +35,6 @@
 
 ### As an energy manager user 
 
-
+- I can create a site which is associated with my account.
 
 
