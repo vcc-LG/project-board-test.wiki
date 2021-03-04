@@ -3,6 +3,7 @@
 ### As a developer
 
 - I can follow a README to install and run the application from scratch locally so that I can easily work on the application
+- I can consult thorough, clear, and up to date technical documentation so that I can work more efficiently  
 - I can consult a style guide so that I create UI assets which match the site style 
 - I can deploy the application to any environment from Slack so that I can control the lifecycle of the application
 - I know where and how to report bugs so that problems in the application can be fixed as quickly as practicable
@@ -23,6 +24,9 @@
 - I can request and receive all data associated with my account to conform to information governance legislation  
 - I am given the option to refuse cookies from the site so that my user rights are respected 
 - I can export the data associated with any chart on the site so that I can have full control of my data
+- I can turn monitoring and/or control of my assets off and on at any time so that I retain control of my assets
+
+
 
 ### As an super-administrative user
 
